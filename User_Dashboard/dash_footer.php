@@ -18,12 +18,12 @@
       document.getElementById("closeB").addEventListener("click", function(){
           document.querySelector(".popup").style.display = "none";
       })
-
     </script>
   </body>
 <style>
 /*SIDEBAR END*/
 /*POPUP START*/
+
 .popup{
     background: rgba(0, 0, 0, 0.6);
     width: 100%;
@@ -39,7 +39,7 @@
 }
 .popup-child1{
     display: flex;
-    gap: 5px;
+    gap: 10px;
 }
 .popup-content{
     height: auto;
